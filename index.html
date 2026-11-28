@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Italian Way — Made in Italy Selection</title>
-<meta name="description" content="A few Italian brands and Italian-made products, chosen one by one: footwear, design kitchenware, pasta, cashmere knitwear and water-sports gear. Links to Amazon.com and Amazon.it.">
+<meta name="description" content="Italian brands and Italian-made products chosen one by one: shoes, leather, jewellery, kitchenware, food and cashmere. On Amazon.com and Amazon.it.">
 <link rel="canonical" href="https://theitalianway.it.com/">
 <link rel="alternate" hreflang="en" href="https://theitalianway.it.com/">
 <link rel="alternate" hreflang="it" href="https://theitalianway.it.com/it/">
@@ -12,21 +12,24 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Italian Way">
 <meta property="og:title" content="The Italian Way — Made in Italy Selection">
-<meta property="og:description" content="A few Italian brands, chosen one by one: footwear, cashmere knitwear and water-sports gear.">
+<meta property="og:description" content="Italian brands and Italian-made products chosen one by one: footwear, leather goods, jewellery, design kitchenware, food, cashmere knitwear and water-sports gear.">
 <meta property="og:url" content="https://theitalianway.it.com/">
 <meta property="og:image" content="https://theitalianway.it.com/img/hero-atelier.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/inter-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 :root {
   --white: #FFFFFF;
   --ink: #14151A;
   --ink-soft: #55565C;
-  --muted: #8B8C92;
+  --muted: #66676E;
   --line: #ECECEC;
-  --accent: #FF6A13;
+  --accent: #CD212A;
+  --green: #00703C;
   --bg: #FFFFFF;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -86,7 +89,7 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-b
 .tile-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
 .tile:hover .tile-img { transform: scale(1.035); }
 .tile-badge {
-  position: absolute; top: 12px; left: 12px; z-index: 2; background: var(--accent); color: var(--white);
+  position: absolute; top: 12px; left: 12px; z-index: 2; background: var(--green); color: var(--white);
   font-size: 11px; font-weight: 800; letter-spacing: 0.02em; padding: 5px 10px; border-radius: 2px; text-transform: uppercase;
 }
 .tile-info { padding: 16px 16px 24px; display: flex; flex-direction: column; flex: 1; }
@@ -125,12 +128,26 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
 
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 860px) {
-  .nav-inner { flex-wrap: wrap; gap: 6px 16px; padding: 12px 24px; } .nav-links { width: 100%; gap: 22px; overflow-x: auto; white-space: nowrap; padding-bottom: 6px; scrollbar-width: none; } .nav-links::-webkit-scrollbar { display: none; }
+  .nav-inner { flex-wrap: wrap; gap: 6px 16px; padding: 12px 24px; } .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 4px 22px; white-space: nowrap; }
   .hero-media { height: 260px; object-position: 78% center; }
   .hero-caption { position: static; padding: 24px 24px 0; gap: 18px; }
   .hero-caption h1 { max-width: 18ch; }
 }
 @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+
+/* Menu, lingua e area di tocco */
+.nav-links { margin-left: auto; }
+.lang-switch { margin-left: 24px; flex-shrink: 0; }
+.lang-switch button { min-width: 32px; min-height: 32px; }
+.nav-brand, .nav-links a, .footer-links a, .section-head .see-all, .tile-cta, .brand-cta { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; }
+.nav-brand { line-height: 30px; }
+.contact-block a { display: inline-block; min-height: 28px; line-height: 1.5; overflow-wrap: anywhere; }
+p a { padding-block: 4px; }
+.footer-links { flex-wrap: wrap; row-gap: 4px; }
+.brand-more .brand-cat { color: var(--white); }
+.brand-more .brand-cta:hover { color: var(--white); text-decoration-thickness: 2px; }
+@media (max-width: 860px) { .nav-links { margin-left: 0; } .lang-switch { margin-left: auto; } }
+@media (max-width: 360px) { .nav-inner { padding-inline: 16px; gap: 6px 10px; } .nav-brand { font-size: 19px; } .nav-links { column-gap: 10px; } .nav-links a { font-size: 13px; } }
 </style>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -146,13 +163,13 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
 <body>
 <nav>
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">THE ITALIAN WAY</a>
-    <ul class="nav-links" style="list-style:none;"><li><a href="index.html" class="active">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><div class="lang-switch"><button class="active" onclick="location.href='index.html'">EN</button><button class="" onclick="location.href='it/index.html'">IT</button></div></ul>
+    <a class="nav-brand" href="/">THE ITALIAN WAY</a>
+    <ul class="nav-links" style="list-style:none;"><li><a href="/" class="active">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul><div class="lang-switch" role="group" aria-label="Language"><button class="active" onclick="location.href='/'">EN</button><button class="" onclick="location.href='/it/'">IT</button></div>
   </div>
 </nav>
 
 <section class="hero">
-  <img class="hero-media" src="img/hero-atelier.jpg" alt="Leather shoes, cashmere sweaters and a potted olive tree on a wooden shelf">
+  <img class="hero-media" src="img/webp/hero-atelier-960.webp" srcset="img/webp/hero-atelier-640.webp 640w, img/webp/hero-atelier-960.webp 960w, img/webp/hero-atelier-1280.webp 1280w, img/webp/hero-atelier-1920.webp 1920w" sizes="(max-width: 462px) 462px, 100vw" width="960" height="540" alt="Leather shoes, cashmere sweaters and a potted olive tree on a wooden shelf" fetchpriority="high">
   <div class="hero-caption">
     <div>
       <h1>The best of Made in Italy, chosen for you</h1>
@@ -177,7 +194,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="footwear">
         <a class="tile-media-wrap ph-1" href="https://www.amazon.it/stores/NeroGiardini/page/E19BB864-04C8-4CF7-9DD2-370126213569?tag=theitalianw0f-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Nero Giardini on Amazon.it">
           <span class="ph-name">Nero Giardini</span>
-          <img class="tile-img" src="img/sel-nero-giardini.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-nero-giardini-800.webp" srcset="img/webp/sel-nero-giardini-480.webp 480w, img/webp/sel-nero-giardini-800.webp 800w, img/webp/sel-nero-giardini-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Nero Giardini</div>
@@ -190,7 +207,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="footwear">
         <a class="tile-media-wrap ph-2" href="https://www.amazon.it/stores/PAOUL/page/0567BABB-10ED-4AB4-939B-7CB25C14422B?tag=theitalianw0f-21" target="_blank" rel="sponsored nofollow noopener" aria-label="PAOUL on Amazon.it">
           <span class="ph-name">PAOUL</span>
-          <img class="tile-img" src="img/sel-paoul.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-paoul-800.webp" srcset="img/webp/sel-paoul-480.webp 480w, img/webp/sel-paoul-800.webp 800w, img/webp/sel-paoul-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">PAOUL</div>
@@ -203,7 +220,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="clothing gifts">
         <a class="tile-media-wrap ph-3" href="https://www.amazon.it/stores/DALLEPIANECASHMERE/page/516DA45C-64C1-444A-AD76-246E452184C9?tag=theitalianw0f-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Dalle Piane Cashmere on Amazon.it">
           <span class="ph-name">Dalle Piane Cashmere</span>
-          <img class="tile-img" src="img/sel-dalle-piane.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-dalle-piane-800.webp" srcset="img/webp/sel-dalle-piane-480.webp 480w, img/webp/sel-dalle-piane-800.webp 800w, img/webp/sel-dalle-piane-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Dalle Piane Cashmere</div>
@@ -216,7 +233,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="clothing gifts">
         <a class="tile-media-wrap ph-4" href="https://www.amazon.it/stores/DuemmeMaglieriaCashmere/page/E74B0C2A-2267-45D8-ACAE-6811F1806AC4?tag=theitalianw0f-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Duemme Maglieria Cashmere on Amazon.it">
           <span class="ph-name">Duemme Maglieria Cashmere</span>
-          <img class="tile-img" src="img/sel-duemme.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-duemme-800.webp" srcset="img/webp/sel-duemme-480.webp 480w, img/webp/sel-duemme-800.webp 800w, img/webp/sel-duemme-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Duemme Maglieria Cashmere</div>
@@ -229,7 +246,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="footwear objects">
         <a class="tile-media-wrap ph-5" href="https://www.amazon.it/dp/B0866RW4SB?tag=theitalianw0f-21" target="_blank" rel="sponsored nofollow noopener" aria-label="Cressi Borocay on Amazon.it">
           <span class="ph-name">Cressi</span>
-          <img class="tile-img" src="img/sel-cressi.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-cressi-800.webp" srcset="img/webp/sel-cressi-480.webp 480w, img/webp/sel-cressi-800.webp 800w, img/webp/sel-cressi-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Cressi</div>
@@ -242,7 +259,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="home objects gifts">
         <a class="tile-media-wrap ph-1" href="https://www.amazon.com/dp/B001DSNM4E?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Alessi 9093 Kettle on Amazon.com">
           <span class="ph-name">Alessi 9093</span>
-          <img class="tile-img" src="img/sel-alessi-9093.jpg" alt="Alessi 9093 Kettle (illustration)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-alessi-9093-800.webp" srcset="img/webp/sel-alessi-9093-480.webp 480w, img/webp/sel-alessi-9093-800.webp 800w, img/webp/sel-alessi-9093-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Alessi 9093 Kettle (illustration)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Alessi 9093 Kettle</div>
@@ -255,7 +272,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="home objects gifts">
         <a class="tile-media-wrap ph-2" href="https://www.amazon.com/dp/B0156A0X00?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Alessi Pulcina on Amazon.com">
           <span class="ph-name">Alessi Pulcina</span>
-          <img class="tile-img" src="img/sel-alessi-pulcina.jpg" alt="Alessi Pulcina (illustration)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-alessi-pulcina-800.webp" srcset="img/webp/sel-alessi-pulcina-480.webp 480w, img/webp/sel-alessi-pulcina-800.webp 800w, img/webp/sel-alessi-pulcina-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Alessi Pulcina (illustration)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Alessi Pulcina Espresso Maker</div>
@@ -266,22 +283,9 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="tile" data-cat="footwear">
-        <a class="tile-media-wrap ph-3" href="https://www.amazon.com/dp/B0CXJQB8T1?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Pantofola d'Oro Vicenza Low on Amazon.com">
-          <span class="ph-name">Pantofola d'Oro Vicenza</span>
-          <img class="tile-img" src="img/sel-pantofola-vicenza.jpg" alt="Pantofola d'Oro Vicenza Low (illustration)" loading="lazy" onerror="this.remove()">
-        </a>
-        <div class="tile-info">
-          <div class="tile-title">Pantofola d'Oro Vicenza Low</div>
-          <div class="tile-sub">Sneakers · Ascoli Piceno, Marche</div>
-          <p class="tile-text">Suede and leather lace-up sneakers from a historic Italian footwear brand.</p>
-          <a class="tile-cta" href="https://www.amazon.com/dp/B0CXJQB8T1?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener">See it on Amazon.com</a>
-        </div>
-      </div>
-
-      <div class="tile" data-cat="footwear">
         <a class="tile-media-wrap ph-4" href="https://www.amazon.com/dp/B0CXJPH3MF?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Pantofola d'Oro Lioni Low on Amazon.com">
           <span class="ph-name">Pantofola d'Oro Lioni</span>
-          <img class="tile-img" src="img/sel-pantofola-lioni.jpg" alt="Pantofola d'Oro Lioni Low (illustration)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-pantofola-lioni-800.webp" srcset="img/webp/sel-pantofola-lioni-480.webp 480w, img/webp/sel-pantofola-lioni-800.webp 800w, img/webp/sel-pantofola-lioni-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Pantofola d'Oro Lioni Low (illustration)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Pantofola d'Oro Lioni Low</div>
@@ -294,7 +298,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="footwear">
         <a class="tile-media-wrap ph-5" href="https://www.amazon.com/dp/B0CJ3TFC8K?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Pantofola d'Oro 1886 Low on Amazon.com">
           <span class="ph-name">Pantofola d'Oro 1886</span>
-          <img class="tile-img" src="img/sel-pantofola-1886.jpg" alt="Pantofola d'Oro 1886 Low (illustration)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-pantofola-1886-800.webp" srcset="img/webp/sel-pantofola-1886-480.webp 480w, img/webp/sel-pantofola-1886-800.webp 800w, img/webp/sel-pantofola-1886-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Pantofola d'Oro 1886 Low (illustration)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Pantofola d'Oro 1886 Low</div>
@@ -307,7 +311,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="food gifts">
         <a class="tile-media-wrap ph-1" href="https://www.amazon.com/dp/B08KGVB2MF?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Gentile Spaghetti di Gragnano IGP on Amazon.com">
           <span class="ph-name">Gentile Gragnano IGP</span>
-          <img class="tile-img" src="img/sel-gentile-pasta.jpg" alt="Gentile Spaghetti di Gragnano IGP (illustration)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-gentile-pasta-800.webp" srcset="img/webp/sel-gentile-pasta-480.webp 480w, img/webp/sel-gentile-pasta-800.webp 800w, img/webp/sel-gentile-pasta-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Gentile Spaghetti di Gragnano IGP (illustration)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Gentile Spaghetti di Gragnano IGP</div>
@@ -320,7 +324,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="food gifts">
         <a class="tile-media-wrap ph-2" href="https://www.amazon.com/dp/B0DX877D76?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Nolano San Marzano DOP on Amazon.com">
           <span class="ph-name">Nolano San Marzano DOP</span>
-          <img class="tile-img" src="img/sel-nolano-san-marzano.jpg" alt="Nolano San Marzano DOP (illustration)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-nolano-san-marzano-800.webp" srcset="img/webp/sel-nolano-san-marzano-480.webp 480w, img/webp/sel-nolano-san-marzano-800.webp 800w, img/webp/sel-nolano-san-marzano-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Nolano San Marzano DOP (illustration)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Nolano San Marzano DOP</div>
@@ -333,7 +337,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="jewellery gifts">
         <a class="tile-media-wrap ph-3" href="https://www.amazon.com/dp/B07T7JZZGW?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Miabella Byzantine Bracelet on Amazon.com">
           <span class="ph-name">Miabella Byzantine Bracelet</span>
-          <img class="tile-img" src="img/sel-miabella-byzantine.jpg" alt="Silver Byzantine chain bracelet on a linen cloth (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-miabella-byzantine-800.webp" srcset="img/webp/sel-miabella-byzantine-480.webp 480w, img/webp/sel-miabella-byzantine-800.webp 800w, img/webp/sel-miabella-byzantine-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Silver Byzantine chain bracelet on a linen cloth (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Miabella Byzantine Bracelet</div>
@@ -346,7 +350,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="jewellery gifts">
         <a class="tile-media-wrap ph-1" href="https://www.amazon.com/dp/B07K8SVFSS?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Miabella 2-Lire Bee Coin Necklace on Amazon.com">
           <span class="ph-name">Miabella 2-Lire Bee Coin Necklace</span>
-          <img class="tile-img" src="img/sel-miabella-bee.jpg" alt="Gold pendant necklace with an Italian bee coin (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-miabella-bee-800.webp" srcset="img/webp/sel-miabella-bee-480.webp 480w, img/webp/sel-miabella-bee-800.webp 800w, img/webp/sel-miabella-bee-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Gold pendant necklace with an Italian bee coin (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Miabella 2-Lire Bee Coin Necklace</div>
@@ -359,7 +363,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="jewellery objects gifts">
         <a class="tile-media-wrap ph-2" href="https://www.amazon.com/dp/B0782VMCRK?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Murano Glass Bracelet by Glass of Venice on Amazon.com">
           <span class="ph-name">Murano Glass Bracelet by Glass of Venice</span>
-          <img class="tile-img" src="img/sel-murano-bracelet.jpg" alt="Multicolour Murano glass bead bracelet on a wooden table (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-murano-bracelet-800.webp" srcset="img/webp/sel-murano-bracelet-480.webp 480w, img/webp/sel-murano-bracelet-800.webp 800w, img/webp/sel-murano-bracelet-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Multicolour Murano glass bead bracelet on a wooden table (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Murano Glass Bracelet by Glass of Venice</div>
@@ -372,7 +376,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="leather gifts">
         <a class="tile-media-wrap ph-1" href="https://www.amazon.com/dp/B085BPL9BX?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Baroncelli Medium Satchel Crossbody on Amazon.com">
           <span class="ph-name">Baroncelli Medium Satchel Crossbody</span>
-          <img class="tile-img" src="img/sel-baroncelli-satchel.jpg" alt="Tan leather satchel handbag on a workshop bench (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-baroncelli-satchel-800.webp" srcset="img/webp/sel-baroncelli-satchel-480.webp 480w, img/webp/sel-baroncelli-satchel-800.webp 800w, img/webp/sel-baroncelli-satchel-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Tan leather satchel handbag on a workshop bench (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Baroncelli Medium Satchel Crossbody</div>
@@ -385,7 +389,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="leather gifts">
         <a class="tile-media-wrap ph-3" href="https://www.amazon.com/dp/B0GTBZ7T76?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Bruno Magli Marina Crossbody on Amazon.com">
           <span class="ph-name">Bruno Magli Marina Crossbody</span>
-          <img class="tile-img" src="img/sel-bruno-magli-marina.jpg" alt="Black leather crossbody clutch on a marble surface (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-bruno-magli-marina-800.webp" srcset="img/webp/sel-bruno-magli-marina-480.webp 480w, img/webp/sel-bruno-magli-marina-800.webp 800w, img/webp/sel-bruno-magli-marina-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Black leather crossbody clutch on a marble surface (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Bruno Magli Marina Crossbody</div>
@@ -398,7 +402,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="footwear leather gifts">
         <a class="tile-media-wrap ph-3" href="https://www.amazon.com/dp/B000JIOZM2?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Bruno Magli Maioco Oxford on Amazon.com">
           <span class="ph-name">Bruno Magli Maioco Oxford</span>
-          <img class="tile-img" src="img/sel-bruno-magli-maioco.jpg" alt="Black leather cap-toe Oxford dress shoe on a marble surface (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-bruno-magli-maioco-800.webp" srcset="img/webp/sel-bruno-magli-maioco-480.webp 480w, img/webp/sel-bruno-magli-maioco-800.webp 800w, img/webp/sel-bruno-magli-maioco-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Black leather cap-toe Oxford dress shoe on a marble surface (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Bruno Magli Maioco Oxford</div>
@@ -411,7 +415,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       <div class="tile" data-cat="leather gifts">
         <a class="tile-media-wrap ph-3" href="https://www.amazon.com/dp/B09W7NZ7N7?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Bosca Old Leather Wallet on Amazon.com">
           <span class="ph-name">Bosca Old Leather Wallet</span>
-          <img class="tile-img" src="img/sel-bosca-wallet.jpg" alt="Dark brown leather bifold wallet on a marble surface (illustrative image)" loading="lazy" onerror="this.remove()">
+          <img class="tile-img" src="img/webp/sel-bosca-wallet-800.webp" srcset="img/webp/sel-bosca-wallet-480.webp 480w, img/webp/sel-bosca-wallet-800.webp 800w, img/webp/sel-bosca-wallet-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Dark brown leather bifold wallet on a marble surface (illustrative image)" onerror="this.remove()" loading="lazy">
         </a>
         <div class="tile-info">
           <div class="tile-title">Bosca Old Leather Wallet</div>
@@ -483,7 +487,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   <div class="wrap">
     <div class="footer-row">
       <div class="footer-brand">THE ITALIAN WAY</div>
-      <ul class="footer-links" style="list-style:none;"><li><a href="index.html" class="active">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul class="footer-links" style="list-style:none;"><li><a href="/" class="active">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
     </div>
     <div class="footer-bottom">
       <p>© 2026 The Italian Way — All rights reserved</p>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Made in Italy Selection — The Italian Way</title>
-<meta name="description" content="A selection of Italian companies and Italian-made products: footwear, design kitchenware, pasta, cashmere knitwear and water-sports gear. Links to Amazon.com and Amazon.it.">
+<meta name="description" content="Our selection of Italian brands and Italian-made products: shoes, leather goods, jewellery, kitchenware, food, cashmere and water sports.">
 <link rel="canonical" href="https://theitalianway.it.com/selection.html">
 <link rel="alternate" hreflang="en" href="https://theitalianway.it.com/selection.html">
 <link rel="alternate" hreflang="it" href="https://theitalianway.it.com/it/selezione.html">
@@ -12,21 +12,24 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Italian Way">
 <meta property="og:title" content="Made in Italy Selection — The Italian Way">
-<meta property="og:description" content="A selection of Italian companies based in Italy: footwear, cashmere knitwear and water-sports gear.">
+<meta property="og:description" content="Italian brands and Italian-made products chosen one by one: footwear, leather goods, jewellery, design kitchenware, food, cashmere knitwear and water-sports gear.">
 <meta property="og:url" content="https://theitalianway.it.com/selection.html">
 <meta property="og:image" content="https://theitalianway.it.com/img/hero-atelier.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/inter-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 :root {
   --white: #FFFFFF;
   --ink: #14151A;
   --ink-soft: #55565C;
-  --muted: #8B8C92;
+  --muted: #66676E;
   --line: #ECECEC;
-  --accent: #FF6A13;
+  --accent: #CD212A;
+  --green: #00703C;
   --bg: #FFFFFF;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -55,12 +58,12 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-b
 .section { padding: 32px 0 56px; }
 .brand-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--line); }
 .brand-card { background: var(--white); padding: 32px 28px; display: flex; flex-direction: column; gap: 8px; overflow: hidden; }
-.brand-img { display: block; width: calc(100% + 56px); max-width: none; margin: -32px -28px 12px; aspect-ratio: 4/3; object-fit: cover; }
+.brand-img { display: block; height: auto; width: calc(100% + 56px); max-width: none; margin: -32px -28px 12px; aspect-ratio: 4/3; object-fit: cover; }
 .brand-more { background: var(--ink); color: var(--white); justify-content: center; align-items: flex-start; gap: 14px; }
 .brand-more .brand-name { color: var(--white); }
 .brand-more .brand-text { color: rgba(255,255,255,0.7); margin: 0; }
 .brand-more .brand-cta { color: var(--white); margin-top: 6px; }
-.brand-cat { font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.brand-cat { font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--green); }
 .brand-name { font-size: 24px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.15; }
 .brand-origin { font-size: 14px; color: var(--muted); }
 .brand-text { font-size: 15px; line-height: 1.6; color: var(--ink-soft); margin: 6px 0 14px; }
@@ -79,11 +82,25 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
 .footer-bottom p { font-size: 12.5px; color: var(--muted); }
 
 @media (max-width: 1000px) { .brand-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 860px) { .nav-inner { flex-wrap: wrap; gap: 6px 16px; padding: 12px 24px; } .nav-links { width: 100%; gap: 22px; overflow-x: auto; white-space: nowrap; padding-bottom: 6px; scrollbar-width: none; } .nav-links::-webkit-scrollbar { display: none; } }
+@media (max-width: 860px) { .nav-inner { flex-wrap: wrap; gap: 6px 16px; padding: 12px 24px; } .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 4px 22px; white-space: nowrap; } }
 @media (max-width: 600px) { .brand-grid { grid-template-columns: 1fr; } }
 .lang-switch { display: flex; gap: 4px; }
 .lang-switch button { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700; background: none; border: none; color: var(--muted); padding: 4px 6px; cursor: pointer; }
 .lang-switch button.active { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Menu, lingua e area di tocco */
+.nav-links { margin-left: auto; }
+.lang-switch { margin-left: 24px; flex-shrink: 0; }
+.lang-switch button { min-width: 32px; min-height: 32px; }
+.nav-brand, .nav-links a, .footer-links a, .section-head .see-all, .tile-cta, .brand-cta { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; }
+.nav-brand { line-height: 30px; }
+.contact-block a { display: inline-block; min-height: 28px; line-height: 1.5; overflow-wrap: anywhere; }
+p a { padding-block: 4px; }
+.footer-links { flex-wrap: wrap; row-gap: 4px; }
+.brand-more .brand-cat { color: var(--white); }
+.brand-more .brand-cta:hover { color: var(--white); text-decoration-thickness: 2px; }
+@media (max-width: 860px) { .nav-links { margin-left: 0; } .lang-switch { margin-left: auto; } }
+@media (max-width: 360px) { .nav-inner { padding-inline: 16px; gap: 6px 10px; } .nav-brand { font-size: 19px; } .nav-links { column-gap: 10px; } .nav-links a { font-size: 13px; } }
 </style>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -99,14 +116,14 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
 <body>
 <nav>
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">THE ITALIAN WAY</a>
-    <ul class="nav-links" style="list-style:none;"><li><a href="index.html">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html" class="active">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><div class="lang-switch"><button class="active" onclick="location.href='selection.html'">EN</button><button class="" onclick="location.href='it/selezione.html'">IT</button></div></ul>
+    <a class="nav-brand" href="/">THE ITALIAN WAY</a>
+    <ul class="nav-links" style="list-style:none;"><li><a href="/">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html" class="active">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul><div class="lang-switch" role="group" aria-label="Language"><button class="active" onclick="location.href='selection.html'">EN</button><button class="" onclick="location.href='it/selezione.html'">IT</button></div>
   </div>
 </nav>
 
 <header class="page-header wrap">
   <h1>Made in Italy Selection</h1>
-  <p class="page-intro">Italian companies based in Italy, chosen one by one. You won't find an endless catalogue here: just a few serious brands, with a direct link to their official store on Amazon.it.</p>
+  <p class="page-intro">Italian brands and Italian-made products, chosen one by one. You won't find an endless catalogue here: just a short list, with direct links to brand stores and product pages on Amazon.it and Amazon.com.</p>
   <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. (In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.)</p>
 </header>
 
@@ -116,7 +133,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
     <div class="brand-grid">
 
       <div class="brand-card" data-cat="footwear">
-        <img class="brand-img" src="img/sel-nero-giardini.jpg" alt="Brown leather shoes on a workbench (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-nero-giardini-800.webp" srcset="img/webp/sel-nero-giardini-480.webp 480w, img/webp/sel-nero-giardini-800.webp 800w, img/webp/sel-nero-giardini-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Brown leather shoes on a workbench (illustrative image)" fetchpriority="high">
         <span class="brand-cat">Footwear</span>
         <h2 class="brand-name">Nero Giardini</h2>
         <span class="brand-origin">Monte San Pietrangeli (Fermo), Marche</span>
@@ -125,7 +142,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="footwear">
-        <img class="brand-img" src="img/sel-paoul.jpg" alt="Dance shoes on a parquet floor with warm lights (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-paoul-800.webp" srcset="img/webp/sel-paoul-480.webp 480w, img/webp/sel-paoul-800.webp 800w, img/webp/sel-paoul-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Dance shoes on a parquet floor with warm lights (illustrative image)">
         <span class="brand-cat">Dance and ceremony shoes</span>
         <h2 class="brand-name">PAOUL</h2>
         <span class="brand-origin">Saonara (Padua), Veneto</span>
@@ -134,7 +151,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="clothing gifts">
-        <img class="brand-img" src="img/sel-dalle-piane.jpg" alt="Folded cashmere sweaters on a wooden shelf (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-dalle-piane-800.webp" srcset="img/webp/sel-dalle-piane-480.webp 480w, img/webp/sel-dalle-piane-800.webp 800w, img/webp/sel-dalle-piane-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Folded cashmere sweaters on a wooden shelf (illustrative image)">
         <span class="brand-cat">Cashmere knitwear</span>
         <h2 class="brand-name">Dalle Piane Cashmere</h2>
         <span class="brand-origin">Prato, Tuscany</span>
@@ -143,7 +160,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="clothing gifts">
-        <img class="brand-img" src="img/sel-duemme.jpg" alt="Light green cashmere scarf and sweater (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-duemme-800.webp" srcset="img/webp/sel-duemme-480.webp 480w, img/webp/sel-duemme-800.webp 800w, img/webp/sel-duemme-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Light green cashmere scarf and sweater (illustrative image)" loading="lazy">
         <span class="brand-cat">Cashmere knitwear</span>
         <h2 class="brand-name">Duemme Maglieria Cashmere</h2>
         <span class="brand-origin">Tuscany</span>
@@ -152,7 +169,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="footwear objects">
-        <img class="brand-img" src="img/sel-cressi.jpg" alt="Water shoes on a pebble beach (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-cressi-800.webp" srcset="img/webp/sel-cressi-480.webp 480w, img/webp/sel-cressi-800.webp 800w, img/webp/sel-cressi-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Water shoes on a pebble beach (illustrative image)" loading="lazy">
         <span class="brand-cat">Sea and water sports</span>
         <h2 class="brand-name">Cressi</h2>
         <span class="brand-origin">Genoa, Liguria</span>
@@ -173,7 +190,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
     <div class="brand-grid">
 
       <div class="brand-card" data-cat="home objects gifts">
-        <img class="brand-img" src="img/sel-alessi-9093.jpg" alt="Alessi kettle with a bird whistle on a wooden table (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-alessi-9093-800.webp" srcset="img/webp/sel-alessi-9093-480.webp 480w, img/webp/sel-alessi-9093-800.webp 800w, img/webp/sel-alessi-9093-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Alessi kettle with a bird whistle on a wooden table (illustrative image)" loading="lazy">
         <span class="brand-cat">Design kitchenware</span>
         <h2 class="brand-name">Alessi 9093 Kettle</h2>
         <span class="brand-origin">Omegna, Piedmont</span>
@@ -182,7 +199,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="home objects gifts">
-        <img class="brand-img" src="img/sel-alessi-pulcina.jpg" alt="Stovetop espresso maker on a wooden table (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-alessi-pulcina-800.webp" srcset="img/webp/sel-alessi-pulcina-480.webp 480w, img/webp/sel-alessi-pulcina-800.webp 800w, img/webp/sel-alessi-pulcina-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Stovetop espresso maker on a wooden table (illustrative image)" loading="lazy">
         <span class="brand-cat">Design kitchenware</span>
         <h2 class="brand-name">Alessi Pulcina Espresso Maker</h2>
         <span class="brand-origin">Omegna, Piedmont</span>
@@ -191,16 +208,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="footwear">
-        <img class="brand-img" src="img/sel-pantofola-vicenza.jpg" alt="Suede lace-up sneaker on a wooden surface (illustrative image)" loading="lazy">
-        <span class="brand-cat">Sneakers</span>
-        <h2 class="brand-name">Pantofola d'Oro Vicenza Low</h2>
-        <span class="brand-origin">Ascoli Piceno, Marche</span>
-        <p class="brand-text">Suede and leather lace-up sneakers from a historic Italian footwear brand that states its production is entirely in Italy.</p>
-        <a class="brand-cta" href="https://www.amazon.com/dp/B0CXJQB8T1?tag=theitalianway-20" target="_blank" rel="sponsored nofollow noopener">See it on Amazon.com</a>
-      </div>
-
-      <div class="brand-card" data-cat="footwear">
-        <img class="brand-img" src="img/sel-pantofola-lioni.jpg" alt="Off-white lace-up sneaker on a wooden surface (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-pantofola-lioni-800.webp" srcset="img/webp/sel-pantofola-lioni-480.webp 480w, img/webp/sel-pantofola-lioni-800.webp 800w, img/webp/sel-pantofola-lioni-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Off-white lace-up sneaker on a wooden surface (illustrative image)" loading="lazy">
         <span class="brand-cat">Sneakers</span>
         <h2 class="brand-name">Pantofola d'Oro Lioni Low</h2>
         <span class="brand-origin">Ascoli Piceno, Marche</span>
@@ -209,7 +217,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="footwear">
-        <img class="brand-img" src="img/sel-pantofola-1886.jpg" alt="Brown low-top sneaker on a wooden surface (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-pantofola-1886-800.webp" srcset="img/webp/sel-pantofola-1886-480.webp 480w, img/webp/sel-pantofola-1886-800.webp 800w, img/webp/sel-pantofola-1886-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Brown low-top sneaker on a wooden surface (illustrative image)" loading="lazy">
         <span class="brand-cat">Sneakers</span>
         <h2 class="brand-name">Pantofola d'Oro 1886 Low</h2>
         <span class="brand-origin">Ascoli Piceno, Marche</span>
@@ -218,7 +226,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="food gifts">
-        <img class="brand-img" src="img/sel-gentile-pasta.jpg" alt="Bundle of long spaghetti with a tomato (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-gentile-pasta-800.webp" srcset="img/webp/sel-gentile-pasta-480.webp 480w, img/webp/sel-gentile-pasta-800.webp 800w, img/webp/sel-gentile-pasta-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Bundle of long spaghetti with a tomato (illustrative image)" loading="lazy">
         <span class="brand-cat">Pasta</span>
         <h2 class="brand-name">Gentile Spaghetti di Gragnano IGP</h2>
         <span class="brand-origin">Gragnano, Campania</span>
@@ -227,7 +235,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="food gifts">
-        <img class="brand-img" src="img/sel-nolano-san-marzano.jpg" alt="Ripe red tomatoes with basil leaves (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-nolano-san-marzano-800.webp" srcset="img/webp/sel-nolano-san-marzano-480.webp 480w, img/webp/sel-nolano-san-marzano-800.webp 800w, img/webp/sel-nolano-san-marzano-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Ripe red tomatoes with basil leaves (illustrative image)" loading="lazy">
         <span class="brand-cat">Tomatoes</span>
         <h2 class="brand-name">Nolano San Marzano DOP</h2>
         <span class="brand-origin">Agro Sarnese-Nocerino, Campania</span>
@@ -236,7 +244,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="jewellery gifts">
-        <img class="brand-img" src="img/sel-miabella-byzantine.jpg" alt="Silver Byzantine chain bracelet on a linen cloth (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-miabella-byzantine-800.webp" srcset="img/webp/sel-miabella-byzantine-480.webp 480w, img/webp/sel-miabella-byzantine-800.webp 800w, img/webp/sel-miabella-byzantine-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Silver Byzantine chain bracelet on a linen cloth (illustrative image)" loading="lazy">
         <span class="brand-cat">Jewellery</span>
         <h2 class="brand-name">Miabella Byzantine Bracelet</h2>
         <span class="brand-origin">Italian-made jewellery, sold by a US brand</span>
@@ -245,7 +253,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="jewellery gifts">
-        <img class="brand-img" src="img/sel-miabella-bee.jpg" alt="Gold pendant necklace with an Italian bee coin (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-miabella-bee-800.webp" srcset="img/webp/sel-miabella-bee-480.webp 480w, img/webp/sel-miabella-bee-800.webp 800w, img/webp/sel-miabella-bee-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Gold pendant necklace with an Italian bee coin (illustrative image)" loading="lazy">
         <span class="brand-cat">Jewellery</span>
         <h2 class="brand-name">Miabella 2-Lire Bee Coin Necklace</h2>
         <span class="brand-origin">Italian-made jewellery, sold by a US brand</span>
@@ -254,7 +262,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="jewellery objects gifts">
-        <img class="brand-img" src="img/sel-murano-bracelet.jpg" alt="Multicolour Murano glass bead bracelet on a wooden table (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-murano-bracelet-800.webp" srcset="img/webp/sel-murano-bracelet-480.webp 480w, img/webp/sel-murano-bracelet-800.webp 800w, img/webp/sel-murano-bracelet-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Multicolour Murano glass bead bracelet on a wooden table (illustrative image)" loading="lazy">
         <span class="brand-cat">Jewellery</span>
         <h2 class="brand-name">Murano Glass Bracelet by Glass of Venice</h2>
         <span class="brand-origin">Handmade in Murano, Venice</span>
@@ -263,7 +271,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="leather gifts">
-        <img class="brand-img" src="img/sel-baroncelli-satchel.jpg" alt="Tan leather satchel handbag on a workshop bench (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-baroncelli-satchel-800.webp" srcset="img/webp/sel-baroncelli-satchel-480.webp 480w, img/webp/sel-baroncelli-satchel-800.webp 800w, img/webp/sel-baroncelli-satchel-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Tan leather satchel handbag on a workshop bench (illustrative image)" loading="lazy">
         <span class="brand-cat">Leather handbags</span>
         <h2 class="brand-name">Baroncelli Medium Satchel Crossbody</h2>
         <span class="brand-origin">Italian-made leather bag, sold by BARONCELLISTORE</span>
@@ -272,7 +280,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="leather gifts">
-        <img class="brand-img" src="img/sel-bruno-magli-marina.jpg" alt="Black leather crossbody clutch on a marble surface (illustrative image)" loading="lazy">
+        <img class="brand-img" src="img/webp/sel-bruno-magli-marina-800.webp" srcset="img/webp/sel-bruno-magli-marina-480.webp 480w, img/webp/sel-bruno-magli-marina-800.webp 800w, img/webp/sel-bruno-magli-marina-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Black leather crossbody clutch on a marble surface (illustrative image)" loading="lazy">
         <span class="brand-cat">Leather handbags</span>
         <h2 class="brand-name">Bruno Magli Marina Crossbody</h2>
         <span class="brand-origin">Bruno Magli, Italian leather bag</span>
@@ -281,7 +289,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="footwear leather gifts">
-        <img class="brand-img" src="img/sel-bruno-magli-maioco.jpg" alt="Black leather cap-toe Oxford dress shoe on a marble surface (illustrative image)" loading="lazy" onerror="this.remove()">
+        <img class="brand-img" src="img/webp/sel-bruno-magli-maioco-800.webp" srcset="img/webp/sel-bruno-magli-maioco-480.webp 480w, img/webp/sel-bruno-magli-maioco-800.webp 800w, img/webp/sel-bruno-magli-maioco-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Black leather cap-toe Oxford dress shoe on a marble surface (illustrative image)" onerror="this.remove()" loading="lazy">
         <span class="brand-cat">Men's leather shoes</span>
         <h2 class="brand-name">Bruno Magli Maioco Oxford</h2>
         <span class="brand-origin">Bruno Magli, since 1936</span>
@@ -290,7 +298,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
       </div>
 
       <div class="brand-card" data-cat="leather gifts">
-        <img class="brand-img" src="img/sel-bosca-wallet.jpg" alt="Dark brown leather bifold wallet on a marble surface (illustrative image)" loading="lazy" onerror="this.remove()">
+        <img class="brand-img" src="img/webp/sel-bosca-wallet-800.webp" srcset="img/webp/sel-bosca-wallet-480.webp 480w, img/webp/sel-bosca-wallet-800.webp 800w, img/webp/sel-bosca-wallet-1200.webp 1200w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 1000px) calc(50vw - 25px), 436px" width="800" height="600" alt="Dark brown leather bifold wallet on a marble surface (illustrative image)" onerror="this.remove()" loading="lazy">
         <span class="brand-cat">Men's leather wallets</span>
         <h2 class="brand-name">Bosca Old Leather Wallet</h2>
         <span class="brand-origin">Bosca, made in Florence</span>
@@ -335,7 +343,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   <div class="wrap">
     <div class="footer-row">
       <div class="footer-brand">THE ITALIAN WAY</div>
-      <ul class="footer-links" style="list-style:none;"><li><a href="index.html">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html" class="active">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul class="footer-links" style="list-style:none;"><li><a href="/">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html" class="active">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
     </div>
     <div class="footer-bottom">
       <p>© 2026 The Italian Way — All rights reserved</p>

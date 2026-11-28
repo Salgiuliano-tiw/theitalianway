@@ -17,16 +17,19 @@
 <meta property="og:image" content="https://theitalianway.it.com/img/hero-etna.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/inter-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 :root {
   --white: #FFFFFF;
   --ink: #14151A;
   --ink-soft: #55565C;
-  --muted: #8B8C92;
+  --muted: #66676E;
   --line: #ECECEC;
-  --accent: #FF6A13;
+  --accent: #CD212A;
+  --green: #00703C;
   --bg: #FFFFFF;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -80,7 +83,7 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-b
   font-family: 'Inter', sans-serif; font-size: 13.5px; font-weight: 700; color: var(--ink);
   background: var(--white); border: 1.5px solid var(--ink); padding: 9px 20px; border-radius: 2px; cursor: pointer;
 }
-.filter-btn.active { background: var(--accent); border-color: var(--accent); color: var(--white); }
+.filter-btn.active { background: var(--green); border-color: var(--green); color: var(--white); }
 
 /* PRODUCT GRID — Zalando style, edge-to-edge photo, no card chrome */
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: var(--line); }
@@ -89,7 +92,7 @@ nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-b
 .tile-img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; background: #ECECEC; transition: transform 0.5s ease; }
 .tile:hover .tile-img { transform: scale(1.035); }
 .tile-badge {
-  position: absolute; top: 12px; left: 12px; background: var(--accent); color: var(--white);
+  position: absolute; top: 12px; left: 12px; background: var(--green); color: var(--white);
   font-size: 11px; font-weight: 800; letter-spacing: 0.02em; padding: 5px 10px; border-radius: 2px; text-transform: uppercase;
 }
 .tile-badge.muted { background: var(--ink); }
@@ -131,10 +134,24 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
 
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 860px) {
-  .nav-inner { flex-wrap: wrap; gap: 6px 16px; padding: 12px 24px; } .nav-links { width: 100%; gap: 22px; overflow-x: auto; white-space: nowrap; padding-bottom: 6px; scrollbar-width: none; } .nav-links::-webkit-scrollbar { display: none; }
+  .nav-inner { flex-wrap: wrap; gap: 6px 16px; padding: 12px 24px; } .nav-links { order: 3; width: 100%; flex-wrap: wrap; gap: 4px 22px; white-space: nowrap; }
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
 }
 
+
+/* Menu, lingua e area di tocco */
+.nav-links { margin-left: auto; }
+.lang-switch { margin-left: 24px; flex-shrink: 0; }
+.lang-switch button { min-width: 32px; min-height: 32px; }
+.nav-brand, .nav-links a, .footer-links a, .section-head .see-all, .tile-cta, .brand-cta { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; }
+.nav-brand { line-height: 30px; }
+.contact-block a { display: inline-block; min-height: 28px; line-height: 1.5; overflow-wrap: anywhere; }
+p a { padding-block: 4px; }
+.footer-links { flex-wrap: wrap; row-gap: 4px; }
+.brand-more .brand-cat { color: var(--white); }
+.brand-more .brand-cta:hover { color: var(--white); text-decoration-thickness: 2px; }
+@media (max-width: 860px) { .nav-links { margin-left: 0; } .lang-switch { margin-left: auto; } }
+@media (max-width: 360px) { .nav-inner { padding-inline: 16px; gap: 6px 10px; } .nav-brand { font-size: 19px; } .nav-links { column-gap: 10px; } .nav-links a { font-size: 13px; } }
 </style>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -144,8 +161,8 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
 <body>
 <nav>
   <div class="nav-inner">
-    <a class="nav-brand" href="index-en.html">THE ITALIAN WAY</a>
-    <ul class="nav-links" style="list-style:none;"><li><a href="index.html">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active">Contact</a></li><div class="lang-switch"><button class="active" onclick="location.href='contact.html'">EN</button><button class="" onclick="location.href='it/contatti.html'">IT</button></div></ul>
+    <a class="nav-brand" href="/">THE ITALIAN WAY</a>
+    <ul class="nav-links" style="list-style:none;"><li><a href="/">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active">Contact</a></li></ul><div class="lang-switch" role="group" aria-label="Language"><button class="active" onclick="location.href='contact.html'">EN</button><button class="" onclick="location.href='it/contatti.html'">IT</button></div>
   </div>
 </nav>
 <header class="page-header wrap"><h1>Contact</h1></header>
@@ -154,7 +171,7 @@ footer { border-top: 1px solid var(--line); padding: 40px 0 24px; margin-top: 40
     <div class="contact-grid">
       <div class="contact-block">
         <h3>Email</h3>
-        <a href="mailto:info@theitalianway.it">info@theitalianway.it</a>
+        <a href="mailto:theitalianwayartigiani@gmail.com">theitalianwayartigiani<wbr>@gmail.com</a>
       </div>
       <div class="contact-block">
         <h3>WhatsApp</h3>
@@ -195,7 +212,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   <div class="wrap">
     <div class="footer-row">
       <div class="footer-brand">THE ITALIAN WAY</div>
-      <ul class="footer-links" style="list-style:none;"><li><a href="index.html">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
+      <ul class="footer-links" style="list-style:none;"><li><a href="/">Home</a></li><li><a href="books.html">Books</a></li><li><a href="selection.html">Selection</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
     </div>
     <div class="footer-bottom">
       <p>© 2026 The Italian Way — All rights reserved</p>

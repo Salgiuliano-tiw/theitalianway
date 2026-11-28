@@ -1,0 +1,3 @@
+Inter, (c) The Inter Project Authors (https://github.com/rsms/inter).
+Distribuito con licenza SIL Open Font License 1.1: https://openfontlicense.org
+File scaricati da fonts.gstatic.com (Google Fonts, Inter v20).
